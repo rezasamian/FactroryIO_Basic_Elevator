@@ -1,2 +1,14 @@
 # FactroryIO_Basic_Elevator
 PLC ladder logic for a three-level box conveyor system with two lifts, built in Siemens TIA Portal V20 for an S7-1200 and simulated with PLCSIM and Factory I/O. Boxes are emitted, routed in sequence to levels 0, 1 and 2, then collected and removed automatically. Uses edge detection, latches, TP timers and a counter-based level sequencer.
+
+## Overview
+Boxes are routed in turn to levels 0, 1 and 2 using two lifts.
+
+## Tools
+TIA Portal V20, S7-1200 (CPU 1214C), PLCSIM, Factory I/O
+
+## Program structure
+Edge detection, start/stop, conveyors, lifts, level sequencer
+
+## Demo
+![Conveyor system animation](Demo.gif)
