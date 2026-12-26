@@ -14,4 +14,4 @@ Edge detection, start/stop, conveyors, lifts, level sequencer
 ![Conveyor system animation](Demo.gif)
 
 ## Credits
-Based on a YouTube tutorial: [(https://www.youtube.com/watch?v=oLxdowtdMNg&list=PLoNuzZ8YcNpoRk85kNIm4ghsrAEEGML6I&index=24)]
+Based on a [YouTube] tutorial: (https://www.youtube.com/watch?v=oLxdowtdMNg&list=PLoNuzZ8YcNpoRk85kNIm4ghsrAEEGML6I&index=24)
