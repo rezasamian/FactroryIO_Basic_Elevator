@@ -10,6 +10,9 @@ TIA Portal V20, S7-1200 (CPU 1214C), PLCSIM, Factory I/O
 ## Program structure
 Edge detection, start/stop, conveyors, lifts, level sequencer
 
+## Code
+[Ladder logic (PDF)](code/ladder.pdf)
+
 ## Demo
 ![Conveyor system animation](Demo.gif)
 
