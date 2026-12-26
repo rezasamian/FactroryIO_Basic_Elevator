@@ -18,3 +18,4 @@ Edge detection, start/stop, conveyors, lifts, level sequencer
 
 ## Credits
 Based on a [YouTube](https://www.youtube.com/watch?v=oLxdowtdMNg&list=PLoNuzZ8YcNpoRk85kNIm4ghsrAEEGML6I&index=24) tutorial:
+and [FactoryIO](https://docs.factoryio.com/tutorials/siemens/setting-up-s7-plcsim-v20/#connecting-factory-io-to-s7-plcsim)
